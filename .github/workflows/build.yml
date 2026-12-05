@@ -3,18 +3,31 @@ name: Build
 on:
   push:
   pull_request:
+  schedule:
+    - cron: "0 0 * * 0"
 
 jobs:
-  plugin_test:
-    name: asdf plugin test
+  test:
+    runs-on: ${{ matrix.os }}
     strategy:
       matrix:
         os:
           - ubuntu-latest
           - macos-latest
-    runs-on: ${{ matrix.os }}
     steps:
-      - name: asdf_plugin_test
-        uses: asdf-vm/actions/plugin-test@v4
+      - uses: actions/checkout@v4
+
+      - uses: asdf-vm/actions/setup@v4
+
+      - uses: erlef/setup-beam@v1
         with:
-          command: lpad --version
+          otp-version: "28.1"
+          elixir-version: "1.19.5"
+
+      - run: asdf plugin add lambdapad "$GITHUB_WORKSPACE"
+      - run: asdf install lambdapad latest
+      - run: asdf set lambdapad latest
+      - run: lpad --version | grep -q '^Lambdapad '
+      - run: asdf install lambdapad 0.9.0
+      - run: asdf set lambdapad 0.9.0
+      - run: lpad --version | grep -q '^Lambdapad 0.9.0'
