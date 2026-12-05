@@ -17,7 +17,7 @@
 - `bash`, `curl`, `git`, `tar`, and [POSIX utilities](https://pubs.opengroup.org/onlinepubs/9699919799/idx/utilities.html).
 - Erlang/OTP and Elixir (e.g. via [asdf-erlang](https://github.com/asdf-vm/asdf-erlang) and [asdf-elixir](https://github.com/asdf-vm/asdf-elixir)) — versions are built from source on install, and `lpad` runs on `escript` from Erlang/OTP.
 
-> Lambdapad versions up to 0.8.0 may not build with current toolchains: 0.2.0–0.3.2 depend on a repository that no longer exists and 0.4.0–0.8.0 require Erlang/OTP ≤ 25; 0.9.0 and newer build with current releases.
+> Versions before 0.4.0 are hidden from `list all`: they depend on a repository that no longer exists and can never build. 0.4.0–0.8.0 are available but require Erlang/OTP ≤ 25; 0.9.0 and newer build with current releases.
 
 # Install
 

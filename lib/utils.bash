@@ -25,7 +25,11 @@ list_github_tags() {
 }
 
 list_all_versions() {
-	list_github_tags
+	# Skip dead releases: every version before 0.4.0 depends on the
+	# github.com/manuel-rubio/earmark repository, which no longer exists, so
+	# they can never build. 0.4.0–0.8.0 stay listed — they still build with
+	# Erlang/OTP ≤ 25.
+	list_github_tags | grep -Ev '^0\.[0-3]\.'
 }
 
 download_release() {
