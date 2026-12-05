@@ -17,9 +17,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: asdf-vm/actions/setup@v4
+      # v4.0.0. https://github.com/asdf-vm/actions/tree/v4.0.0
+      - uses: asdf-vm/actions/setup@1902764435ca0dd2f3388eea723a4f92a4eb8302
 
-      - uses: erlef/setup-beam@v1
+      # v1.24.1. https://github.com/erlef/setup-beam/tree/v1.24.1
+      - uses: erlef/setup-beam@54075bcc5e249e4758d363f27d099f55d843f124
         with:
           otp-version: "28.1"
           elixir-version: "1.19.5"
