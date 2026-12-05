@@ -1,7 +1,6 @@
 # [asdf-lambdapad](https://github.com/joeljuca/asdf-lambdapad)
 
-[![Build](https://github.com/joeljuca/asdf-lambdapad/actions/workflows/build.yml/badge.svg)](https://github.com/joeljuca/asdf-lambdapad/actions/workflows/build.yml)
-[![Lint](https://github.com/joeljuca/asdf-lambdapad/actions/workflows/lint.yml/badge.svg)](https://github.com/joeljuca/asdf-lambdapad/actions/workflows/lint.yml)
+[![Build](https://github.com/joeljuca/asdf-lambdapad/actions/workflows/checks.yml/badge.svg)](https://github.com/joeljuca/asdf-lambdapad/actions/workflows/checks.yml)
 [![Author](https://img.shields.io/badge/joeljuca.com-white?logo=google-chrome)](https://joeljuca.com)
 
 [asdf](https://asdf-vm.com) plugin for [Lambdapad](https://lambdapad.com).
