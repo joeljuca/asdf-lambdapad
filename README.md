@@ -1,3 +1,9 @@
+**IMPORTANT: This project has moved to the Lambdapad org: [github.com/lambdapad/asdf-lambdapad](https://github.com/lambdapad/asdf-lambdapad).**
+
+This repo will be archived and made read-only.
+
+---
+
 # [asdf-lambdapad](https://github.com/joeljuca/asdf-lambdapad)
 
 [![Build](https://github.com/joeljuca/asdf-lambdapad/actions/workflows/checks.yml/badge.svg)](https://github.com/joeljuca/asdf-lambdapad/actions/workflows/checks.yml)
